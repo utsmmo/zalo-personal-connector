@@ -1,0 +1,23 @@
+{
+  "name": "zalo-personal-connector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zalo personal account connector (unofficial, on top of zca-js): QR login, messages, files, stickers, reactions, recall, friends, history",
+  "main": "src/lib.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node examples/demo.js",
+    "test": "node --test test/connector.test.js test/lib.test.js"
+  },
+  "engines": {
+    "node": ">=22.15"
+  },
+  "dependencies": {
+    "https-proxy-agent": "^9.1.0",
+    "node-fetch": "^3.3.2",
+    "socks-proxy-agent": "^9.0.0",
+    "zca-js": "^2.4.0"
+  },
+  "exports": "./src/lib.js"
+}
